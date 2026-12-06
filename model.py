@@ -2102,13 +2102,5 @@ elif page == "📊 Learning Analytics":
         )
 
 
-# ============================================================
-# 30. FOOTER
-# ============================================================
 
-st.sidebar.divider()
-
-st.sidebar.caption(
-    "Learnify AI | GenAI Learning Platform"
-)
 

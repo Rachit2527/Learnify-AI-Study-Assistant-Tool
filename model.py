@@ -828,11 +828,6 @@ st.sidebar.write("**LLM Provider:** Hugging Face")
 st.sidebar.caption(f"Chat model: {HF_MODEL}")
 st.sidebar.caption(f"Embedding model: {HF_EMBEDDING_MODEL}")
 
-if HF_TOKEN:
-    st.sidebar.success("API token loaded")
-else:
-    st.sidebar.warning("API token missing")
-
 
 # ============================================================
 # 16. DASHBOARD

@@ -2115,9 +2115,6 @@ elif page == "📊 Learning Analytics":
 st.sidebar.divider()
 
 st.sidebar.caption(
-    "Learnify AI | Hybrid ML + GenAI Learning Platform"
+    "Learnify AI | GenAI Learning Platform"
 )
 
-st.sidebar.caption(
-    "Built with Streamlit, Hugging Face, FAISS and Scikit-learn"
-)
